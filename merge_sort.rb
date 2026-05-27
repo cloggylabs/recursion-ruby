@@ -22,8 +22,8 @@ def merge_sort(arr)
   return merge(merge_sort(left_arr),merge_sort(right_arr))
 end
 
-merge_sort([])
-merge_sort([73])
-merge_sort([1, 2, 3, 4, 5])
-merge_sort([3, 2, 1, 13, 8, 5, 0, 1]) 
-merge_sort([105, 79, 100, 110])
+puts(merge_sort([73]))
+puts(merge_sort([]))
+puts(merge_sort([1, 2, 3, 4, 5]))
+puts(merge_sort([3, 2, 1, 13, 8, 5, 0, 1])) 
+puts(merge_sort([105, 79, 100, 110]))
